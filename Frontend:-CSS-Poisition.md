@@ -1,4 +1,4 @@
--INTRO
+- INTRO
 
 최근 페이지에서 특정 위치에 Button JSX Object를 놓을 일이 있었는데,
 기존에 row, col 이용해서 하는 방식으로는 원하는 모습으로 나오지 않았음.
