@@ -19,4 +19,4 @@ express를 이용해서 80포트로 간단한 static file hosting은 가능할 �
 - CSS position  
   
 https://developer.mozilla.org/ko/docs/Web/CSS/position  
-ip 주소:  :)  
+ip 주소: http://3.211.255.14/
