@@ -29,4 +29,5 @@ ethernet 0으로, 192.168.20.13라는 아이가
 192.168.30.46라는 ip로 패킷을 배달해달라고 요청을 하였다. 어떻게 될까??  
 ->  "Destination network unreachable".  
 그런데 전체적으로 보니 아래와 같은 상황이라고 해보자!  
-Ethernet0(192.168.20.1/24)| ROUTER A |Ethernet1(192.168.10.1/24)///Ethernet0(192.168.10.254/24)| ROUTER B |Ethernet1(192.168.30.254/24)  
+Ethernet0(192.168.20.1/24)| ROUTER A |Ethernet1(192.168.10.1/24)  
+Ethernet0(192.168.10.254/24)| ROUTER B |Ethernet1(192.168.30.254/24)  
