@@ -10,7 +10,7 @@
 
 그런데 또 간단히 내용만 설명하기에는 분량이 짧아서 직접 render된 페이지를 보여주려다보니  
 그나마 익숙한 react app 이용하려 했으나.. 80포트가 아니면 굳이 결재를 받아서 렌더링을 해야하길래  
-express를 이용해서 간단한 static file hosting은 가능할 것 같아서  
+express를 이용해서 80포트로 간단한 static file hosting은 가능할 것 같아서  
 환경은 그렇게 구성(on EC2).  
 (https://dev.to/loujaybee/using-create-react-app-with-express)  
 -> AWS EC2(OS: AWS Linux 2) 위에서 구현해보니 node 설치하고 root 권한으로 express 호스팅 시 sudo가 node / npm을 못찾는 issue 가 있음: 심볼릭 링크 걸어서 해결(sudo ln -s 설치된노드위치/bin/node usr/bin/node, bin/npm, lib/npm, lib/node)
