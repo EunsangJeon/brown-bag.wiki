@@ -13,7 +13,7 @@
 express를 이용해서 80포트로 간단한 static file hosting은 가능할 것 같아서  
 환경은 그렇게 구성(on EC2).  
 (https://dev.to/loujaybee/using-create-react-app-with-express)  
-(https://www.valentinog.com/blog/react-webpack-babel/)
+(https://www.valentinog.com/blog/react-webpack-babel/)  
 -> AWS EC2(OS: AWS Linux 2) 위에서 구현해보니 node 설치하고 root 권한으로 express 호스팅 시 sudo가 node / npm을 못찾는 issue 가 있음: 심볼릭 링크 걸어서 해결(sudo ln -s 설치된노드위치/bin/node usr/bin/node, bin/npm, lib/npm, lib/node)
 
 - CSS position  
