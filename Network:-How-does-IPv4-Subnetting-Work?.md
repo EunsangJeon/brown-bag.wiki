@@ -31,3 +31,6 @@ ethernet 0으로, 192.168.20.13라는 아이가
 그런데 전체적으로 보니 아래와 같은 상황이라고 해보자!  
 Ethernet0(192.168.20.1/24)| ROUTER A |Ethernet1(192.168.10.1/24)  
 Ethernet0(192.168.10.254/24)| ROUTER B |Ethernet1(192.168.30.254/24)  
+내 친구 Router B는 network id 192.168.30.0 에 패킷을 보내줄 수 있을 것 같은데??  
+-> Router table에 정보를 추가하면 된다! 나는 Router B에게 주면 Router B가 패킷을 전달해 줄 것이니까!  
+Network ID: 192.168.30.0 (11000000.10101000.00011110.00000000) - subnet mask /24 - Accessible via 192.168.10.254  
