@@ -1,7 +1,7 @@
 - INTRO
 
 최근 페이지에서 특정 위치에 Button JSX Object를 놓을 일이 있었는데,
-기존에 row, col 이용해서 하는 방식으로는 원하는 모습으로 나오지 않았음.
+기존에 row, col 이용해서 하는 방식으로는 원하는 모습으로 나오지 않았음.  
 (row 와 col에 대한 간단한 설명 https://www.tutorialspoint.com/html/html_layouts.htm)
 
 희원님 조언으로 css를 통해 직접 position을 줄 수 있어서 그걸 소개해 보려고 함.
