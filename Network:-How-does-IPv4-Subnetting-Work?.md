@@ -1,12 +1,12 @@
-How does IPv4 Subnetting Work?  
+# How does IPv4 Subnetting Work?  
 https://serverfault.com/questions/49765/how-does-ipv4-subnetting-work/49836  
 (Network: CIDR and Subnetting 와 겹치는 부분은 생략했습니다)  
   
-- Subnet의 존재 이유
+### Subnet의 존재 이유
   
 IP subnets는 router가 패킷을 적절한 목적지(destination)으로 보내기 위해 존재한다.  
   
-- How a Router Works?
+### How a Router Works?
   
 나는 라우터이고 어떤 패킷이 내부 망에서 192.168.10.2에 전달돼야 한다고 하자.  
 나는 두 개의 ehternet과 접해 있다.  
@@ -22,7 +22,7 @@ Ethernet1 - 192.168.10.1, subnet mask /24
 `11000000.10101000.00001010.00000000`  
 `!!!!!!!!.!!!!!!!!.!!!!!!!!.xxxxxxxx`  
 
-- 하지만 모르는 ip로 패킷을 보내야한다면??  
+### 하지만 모르는 ip로 패킷을 보내야한다면??  
   
 나는 라우터이다.  
 ethernet 0으로, 192.168.20.13라는 아이가  
@@ -35,7 +35,7 @@ Ethernet0(192.168.10.254/24)| ROUTER B |Ethernet1(192.168.30.254/24)
 -> Router table에 정보를 추가하면 된다! 나는 Router B에게 주면 Router B가 패킷을 전달해 줄 것이니까!  
 Network ID: 192.168.30.0 (11000000.10101000.00011110.00000000) - subnet mask /24 - Accessible via 192.168.10.254  
 
-- 와.. 근데 이건 진짜 모르는 IP 인데??  
+### 와.. 근데 이건 진짜 모르는 IP 인데??  
   
 하지만 위의 상황에서 갑자기 라우터인 나한테, 172.16.31.92에 패킷을 전해달라는 부탁이 왔다..  
 라우팅 테이블을 뒤져봐도 없어서 192.168.20.254/24 라는 답변을 할 수 밖에 없었다.
