@@ -30,3 +30,4 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
 `___11_______________`  
   
 * 트리의 깊이
+* 트리의 넓이  
