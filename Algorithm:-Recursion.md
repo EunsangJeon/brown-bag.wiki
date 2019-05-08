@@ -32,3 +32,8 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
   
 * 트리의 깊이
 * 트리의 넓이  
+  
+### 머지 소트
+  
+머지 소트도 대표적인 재귀형 함수.  
+원래 배열을 반으로 쪼개서 다시 머지 소트에 넣고...  
