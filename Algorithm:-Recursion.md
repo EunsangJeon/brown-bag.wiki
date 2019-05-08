@@ -17,5 +17,4 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
 * 팩토리얼  
 > factorial(N) = N * factorial(N - 1)
 * 피보나치 수열  
-> 
-  
+> F(n) = F(n - 1) + F(n - 2)  
