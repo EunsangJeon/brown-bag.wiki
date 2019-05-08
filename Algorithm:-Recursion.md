@@ -22,3 +22,5 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
 ### 트리  
   
 트리는 root로부터 가지가 쳐 나온 구조로, 뿌리로부터 root까지 반복적으로 작업을 할 때 재귀와 잘 맞다.  
+
+* 트리의 깊이
