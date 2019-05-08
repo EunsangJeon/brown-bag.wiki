@@ -10,7 +10,7 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
 그럼 그 사람이 또 1살 어린 사람한테 같은 말을 하고, 또 하고, 또 하고 ...  
 마지막에 5살짜리 애가 내 옆의 4살짜리한테 "이게 재귀야!" 라고 하게 되면 성공.  
 
-> N 과 N - 1 과의 관계와, N = 0 (또는 1)일 때의 리턴만 구상하면 재귀로 무엇이든 작성 가능
+> N 과 N - 1의 관계와, N 초기값 때의 리턴만 구상하면 재귀로 무엇이든 작성 가능
 
 ### 간단한 것부터!  
 
@@ -18,3 +18,7 @@ https://medium.freecodecamp.org/recursion-demystified-99a2105cb871
 > factorial(N) = N * factorial(N - 1)
 * 피보나치 수열  
 > F(n) = F(n - 1) + F(n - 2)  
+
+### 트리  
+  
+트리는 root로부터 가지가 쳐 나온 구조로, 재귀와 잘 맞다.
