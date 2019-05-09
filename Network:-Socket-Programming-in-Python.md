@@ -6,3 +6,8 @@
 * 1971: ARPANET
 * 1983: Berkeley sockets(Berkeley Software Distribution (BSD))
 * 1990년대 www의 발전으로 소켓 프로그램의 api도 나날이 발전했다. 물론 저수준(low-level)은 옛 모습 그대로 남아있으나.
+
+### TCP Sockets
+실습에 사용될 소켓은 TCP 프로토콜을 사용. UDP에 TCP는 아래와 같은 장점을 가진다.
+* Reliable: 손실된 패킷이 있다면 재전송
+* Has in-order data delivery: 데이터를 받는 입장에서, 데이터를 보낸 곳에서 보낸 순서대로 받을 수 있다.
