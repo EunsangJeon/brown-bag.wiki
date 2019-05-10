@@ -10,4 +10,26 @@
 ### TCP Sockets
 실습에 사용될 소켓은 TCP 프로토콜을 사용. UDP에 TCP는 아래와 같은 장점을 가진다.
 * Reliable: 손실된 패킷이 있다면 재전송
-* Has in-order data delivery: 데이터를 받는 입장에서, 데이터를 보낸 곳에서 보낸 순서대로 받을 수 있다.
+* Has in-order data delivery: 데이터를 받는 입장에서, 데이터를 보낸 곳에서 보낸 순서대로 받을 수 있다.  
+  
+전체적인 TCP에서의 통신 흐름은 아래와 같다.  
+`SERVER............`  
+`..................`  
+`socket............`   
+`..|...............`  
+`.bind.......CLIENT`   
+`..|...............` :server creating listening socket  
+`listen......socket`  
+`..|............|..`  
+`accept.........|..`  
+`..|............|..`  
+`..|<------>connect` :establishing connection, three-way handshake  
+`..|............|..`    
+`..|............|..`     
+`{recv<-------send}` :client sending data, server receiving data  
+`{.|............|.}`  
+`{send------->recv}` :server sending data, client receiving data   
+`..|............|.}`   
+`.recv<-------close` :client sending message  
+`..|...............`  
+`close.............`  
