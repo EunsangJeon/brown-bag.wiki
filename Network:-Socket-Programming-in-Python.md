@@ -33,3 +33,9 @@
 `.recv<-------close` :client sending message  
 `..|...............`  
 `close.............`  
+
+### 통신중인 프로세스를 확인하고 싶다면?  
+* netstat -an  
+* lsof -i -n  
+  
+다양한 옵션이 있으니 이건 시간을 두고 찾아보자.  
