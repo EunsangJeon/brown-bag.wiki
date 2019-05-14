@@ -36,7 +36,7 @@
 
 ### Echo Server / Echo Client 
 
-코드를 봅시다
+코드를 봅시다.
 
 ### 통신중인 프로세스를 확인하고 싶다면?  
 * netstat -an  
@@ -44,6 +44,18 @@
   
 다양한 옵션이 있으니 이건 시간을 두고 찾아보자.  
   
-###  localhost(127.0.0.1)?  
+### localhost(127.0.0.1)?  
   
 Loopback interface / Ethernet interface
+
+### 위의 echo 통신의 문제점?
+
+* How do we handle multiple connections concurrently?  
+  -> Asynchronous I/O(python 3.4부터 사용), thread 등이 일반적으로 사용  
+  -> 이 예제에서는 select()(Selectors 이용)를 사용  
+* We need to call send() and recv() until all data is sent or received.  
+
+### Multi-Connection Server and Client  
+  
+코드를 봅시다.  
+  
