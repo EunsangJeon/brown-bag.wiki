@@ -39,3 +39,7 @@
 * lsof -i -n  
   
 다양한 옵션이 있으니 이건 시간을 두고 찾아보자.  
+  
+###  localhost(127.0.0.1)?  
+  
+Loopback interface / Ethernet interface
