@@ -54,6 +54,7 @@ Loopback interface / Ethernet interface
   -> Asynchronous I/O(python 3.4부터 사용), thread 등이 일반적으로 사용  
   -> 이 예제에서는 select()(Selectors 이용)를 사용  
 * We need to call send() and recv() until all data is sent or received.  
+  -> 오늘 이 시간에는 여기까지는 보지 않을 것입니다. 원문을 참고하세요 :)  
 
 ### Multi-Connection Server and Client  
   
