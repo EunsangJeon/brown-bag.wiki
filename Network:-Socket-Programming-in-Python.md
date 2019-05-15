@@ -59,3 +59,7 @@ Loopback interface / Ethernet interface
   
 코드를 봅시다.  
   
+### 그 밖에  
+  
+* ping 은 host가 죽었는지 살았는지 ICMP 프로토콜을 이용해서 네트워크릍 통해 확인  
+* wireshark로 자세하게 통신 과정을 trace 할 수도 있음 (ex: tshark -i lo0 'tcp port 65432')
