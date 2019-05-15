@@ -18,5 +18,10 @@ Memcached는 기본적으로 python에서 제공하는 dictionary와 크게 다�
 Key에 value를 assign하는 set과 key로부터 value를 가져오는 get이 기본적으로 쓰인다.  
 이걸 python에서 쉽게 쓰기위해서는 pymemcache라는 python library를 사용할 수 있다.  
 
-
+### 이렇게 간단하다고?  
+  
+`>>> from pymemcache.client import base`  
+`>>> client = base.Client(('localhost', 11211))`  
+`>>> client.set('some_key', 'some value')`  
+`>>> client.get('some_key')`  
 
