@@ -1,0 +1,22 @@
+# Python + Memcached: Efficient Caching in Distributed Applications  
+> https://realpython.com/python-memcache-efficient-caching/  
+  
+(Python)어플리케이션을 짤 때 caching은 중요하다. Python은 built-in 같은 내장 cache를 제공하지만,  
+local python process에 제한되어 있다는 한계를 가진다.  
+cache된 내용을 네트워크로 공유해야하거나 하는 대형 application에는 내장 모듈만으로는 부족하다.  
+오늘날에는 다양한 redis, memcached 같은 다양한 cache 옵션들이 있다.  
+여기서는 memcached 이용할 것임.  
+
+### Memcached  
+  
+Memcached는 기본적으로 python에서 제공하는 dictionary와 크게 다르지 않다.(다르긴 하다 ㅋㅋ)  
+가장 큰 차이점을 들자면  
+  
+* Keys와 values는 byte 단위이고  
+* Keys와 values 일정 expiration time이 지나면 없어진다.  
+  
+Key에 value를 assign하는 set과 key로부터 value를 가져오는 get이 기본적으로 쓰인다.  
+이걸 python에서 쉽게 쓰기위해서는 pymemcache라는 python library를 사용할 수 있다.  
+
+
+
