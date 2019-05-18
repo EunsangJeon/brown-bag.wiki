@@ -1,4 +1,4 @@
-### installation message
+## installation message
   
 We've installed your MySQL database without a root password. To secure it run:  
 > mysql_secure_installation  
