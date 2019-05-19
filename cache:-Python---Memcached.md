@@ -28,6 +28,15 @@ Key에 value를 assign하는 set과 key로부터 value를 가져오는 get이 �
 ### Automatically Expiring Cached Data  
   
 memcached에 데이터를 넣을 때, expiration time을 초 단위로 넣을 수 있다.  
-이러한 Cache invalidation은 cache memory가 유한하다는 이유 및 데이터의 유효성 등을 위해 중요하다.  
-Cache된 데이터가 살아있는 시간을 TTL이라고 표현한다.  
-그렇기 떄문에 일반적으로 캐쉬된 데이터에 접근할 때에는 없을 수도 있다는 에외를 항상 유념해야 한다.
+이러한 Cache invalidation은 cache memory가 유한하다는 이유 때문에 중요하다.  
+(TTL 때문에 만료가 됐든, 메모리가 다 차서 최근 쿼리된 데이터로 대체되었든 찾고자 하는 캐쉬가 hit 하지 못할 수 있음)  
+그렇기 떄문에 일반적으로 캐쉬된 데이터에 접근할 때에는 없을 수도 있다는 에외를 항상 유념해야 한다.  
+  
+### Warming Up a Cold Cache  
+  
+cache서버를 한 곳에서 다른 곳으로 옮겼다고 생각해보자.  
+만약 한 번에 옮긴다면, cache가 되어있지 않기 때문에 원격 db나 api등 원래 데이터가 있는 곳으로 트래픽이 몰릴 것이다.  
+그것을 막기위해 cache를 도입했을 것이기 때문에 이것을 피하는 것이 바람직한 상황일 것임은 분명하다.  
+  
+### Check And Set  
+  
