@@ -30,3 +30,4 @@ Key에 value를 assign하는 set과 key로부터 value를 가져오는 get이 �
 memcached에 데이터를 넣을 때, expiration time을 초 단위로 넣을 수 있다.  
 이러한 Cache invalidation은 cache memory가 유한하다는 이유 및 데이터의 유효성 등을 위해 중요하다.  
 Cache된 데이터가 살아있는 시간을 TTL이라고 표현한다.  
+그렇기 떄문에 일반적으로 캐쉬된 데이터에 접근할 때에는 없을 수도 있다는 에외를 항상 유념해야 한다.
