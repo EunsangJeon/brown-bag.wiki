@@ -40,6 +40,13 @@ cache서버를 한 곳에서 다른 곳으로 옮겼다고 생각해보자.
   
 ### Check And Set  
   
-사실 이렇게 쓰는 케이스는 어떤 경우인지 잘 모르겠지만(여기서는 캐쉬를 사용한 누적 사용자의 수라고 나타나있기는 함)  
+사실 이렇게 쓰는 케이스가 많은지 잘 모르겠지만(여기서는 캐쉬를 사용한 누적 사용자의 수라고 나타나있기는 함)  
+`def on_visit(client):`
+    `result = client.get('visitors')`
+    `if result is None:`
+        `result = 1`
+    `else:`
+        `result += 1`
+    `client.set('visitors', result)`
 
   
