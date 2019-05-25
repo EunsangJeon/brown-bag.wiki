@@ -41,12 +41,25 @@ cache서버를 한 곳에서 다른 곳으로 옮겼다고 생각해보자.
 ### Check And Set  
   
 사실 이렇게 쓰는 케이스가 많은지 잘 모르겠지만(여기서는 캐쉬를 사용한 누적 사용자의 수라고 나타나있기는 함)  
-`def on_visit(client):`
-    `result = client.get('visitors')`
-    `if result is None:`
-        `result = 1`
-    `else:`
-        `result += 1`
-    `client.set('visitors', result)`
-
+def on_visit(client):  
+&nbsp; &nbsp; result = client.get('visitors')  
+&nbsp; &nbsp; if result is None:  
+&nbsp; &nbsp; &nbsp; &nbsp; result = 1  
+&nbsp; &nbsp; else:  
+&nbsp; &nbsp; &nbsp; &nbsp; result += 1  
+&nbsp; &nbsp; client.set('visitors', result)  
+  
+위의 방식으로 몇번 cache가 call됐는지를 계산하면 안된다.  
+아직 업데이트가 안된 cache를 다른 프로세스에서 사용하는 경욱 발생할 수 있다.  
+따라서 아래처럼 CAS operation을 사용해야 한다.  
+  
+def on_visit(client):  
+&nbsp; &nbsp; while True:  
+&nbsp; &nbsp; &nbsp; &nbsp; result, cas = client.gets('visitors')  
+&nbsp; &nbsp; &nbsp; &nbsp; if result is None:  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; result = 1  
+&nbsp; &nbsp; &nbsp; &nbsp; else:  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; result += 1  
+&nbsp; &nbsp; &nbsp; &nbsp; if client.cas('visitors', result, cas):  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; break  
   
