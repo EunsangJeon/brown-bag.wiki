@@ -10,4 +10,12 @@
 `touch index.js`  
 `npm init`  
 `npm i nodemon mongoose fastify fastify-swagger boom`  
-* mongoose는 
+* mongoose는 직관적이고 schema 기반으로 application data를 관리하게 해준다.  
+* fastify는 hapi와 express에서 영감을 받아 만들어진, 매우 빠른 web framework이다.  
+* swagger는 api에 대한 사양을 관리할 수 있는 framework  
+* boom은 http error에 대한 utility를 제공하는 툴이다.  
+* nodemon은 지정된 디렉토리의 파일이 수정될 때 노드를 재시작해주는 모듈이다.  
+`“start”: “./node_modules/nodemon/bin/nodemon.js ./src/index.js”,`  
+package.json에 추가한다.  
+
+  
