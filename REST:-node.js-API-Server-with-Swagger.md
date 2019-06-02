@@ -18,10 +18,21 @@
 `“start”: “./node_modules/nodemon/bin/nodemon.js ./index.js”,`  
 package.json에 추가한다.  
   
-# Node  
+# Hello world!  
   
 코드를 봅시다!  
   
-# Swagger
+# Model  
+  
+코드를 봅시다!  
+
+# Controller  
+  
+... in Javascript:  
+스프레드: https://stackoverflow.com/questions/31048953/what-do-these-three-dots-in-react-do  
+디스트럭션: https://codeburst.io/use-es2015-object-rest-operator-to-omit-properties-38a3ecffe90  
+코드를 봅시다.  
+  
+# 
 
   
