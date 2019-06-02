@@ -15,7 +15,13 @@
 * swagger는 api에 대한 사양을 관리할 수 있는 framework  
 * boom은 http error에 대한 utility를 제공하는 툴이다.  
 * nodemon은 지정된 디렉토리의 파일이 수정될 때 노드를 재시작해주는 모듈이다.  
-`“start”: “./node_modules/nodemon/bin/nodemon.js ./src/index.js”,`  
+`“start”: “./node_modules/nodemon/bin/nodemon.js ./index.js”,`  
 package.json에 추가한다.  
+  
+# Node  
+  
+코드를 봅시다!  
+  
+# Swagger
 
   
