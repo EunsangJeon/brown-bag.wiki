@@ -32,7 +32,7 @@
 
 * 그리고 일반적으로 쓰는 데에는 문제가 없어 보입니다
 
-* (예제1: 01-var-for.js)
+* (예제1)
 
 * 하지만 var에는 한 가지 크리티컬한 문제가 있으니..
 
@@ -40,10 +40,28 @@
 
 * var은 block 단위가 아니라 function, module, namespace 단위로 scope을 책정합니다.
 
-* (예제2: node 02-var-scope-weird.js)
+* (예제2)
 
 * 이로 인해 위와 같이 단순히 이상해 보이는 것 뿐 아니라, 함수에 값을 넘길 때의 변수의 capturing 또한 직관적이지 않게 됩니다
 
-* (예제3: node 03-var-scope-weird-again.js)
+* (예제3)
 
 * 이는 프로그래머가 의도치 않게 오동작하는 코드를 작성하게 되는 빌미를 제공한다는 점에서 문제가 제기되어 왔습니다.
+
+* let을 사용하면 이러한 문제들이 깔끔히 사라집니다
+
+* (예제4,5)
+
+## Destructing
+
+* 추가적으로 ES6의 변수에 관한 내용 중 눈여겨 볼 것으로 destructing과 spread가 있습니다.
+
+* Destructing은 말 그대로 변수에 값을 assign할 때 구조를 destruct 할 수 있는 개념입니다. Array, Object, Tuple에서 모두 사용 가능합니다.
+
+* (예제6,7)
+
+## Spread syntax
+
+* Destructing과 대비되는 문법으로, 말 그대로 내용물을 전개하는 구문입니다. Array, Object, Tuple에서 무도 사용가능합니다.
+
+* (예제8)
