@@ -1,16 +1,16 @@
-## Prerequisite(Not Covered Today):
+## Prerequisite(not covered today):
 
 1. Unless you want to pull and build default image from Dockerhub, you need too write Dockerfile and build.
 2. With the image built above, you need to tag it again and push it into ECR
 3. Ingress Controller must be set
 
-## Let's check get information about the image you wanna use:
+## Let's get information about the image you wanna use:
 
-You need to get authorization to ECR first.
+You need an authorization for ECR first.
 
-* This one itself is very trick when you are new to the system.
+* This one is quite tricky when you are new to the system.
 
-* You need get password to ECR with your aws configuration and then pass it to ecr login command
+* You need to get password to ECR with your aws configuration and then pass it to ecr login command
 
 * The simplest way:
 
